@@ -553,7 +553,7 @@
   .sheet-close:hover{background:#F3EFE4}
   .sheet-close svg{width:17px;height:17px}
   .form{margin-top:18px}
-  .field{margin-top:16px;min-width:0;border:0;padding:0}
+  .field{margin-top:16px;min-width:0;min-inline-size:0;border:0;padding:0}
   .field:first-of-type{margin-top:14px}
   .field-label,.field legend{display:block;padding:0;font-size:var(--fs-sm);font-weight:800;letter-spacing:-.02em;line-height:1.5;color:var(--ink);margin-bottom:8px}
   .req{color:var(--clay);font-weight:800}
@@ -579,11 +579,11 @@
   .chip input:checked + span small{color:#CFDDCB}
   .chip input:focus-visible + span{outline:2.5px solid var(--forest);outline-offset:2px}
   .chips.is-invalid .chip span{border-color:#CE7C58}
-  .chips--age{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .chips--age{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;min-inline-size:0}
   .chips--age .chip{display:flex;min-width:0}
   .chip--age span{flex:1;flex-direction:column;gap:1px;min-height:58px;min-width:0;padding:7px 6px;font-size:var(--fs-sm)}
   .chip--age span small{margin:0;font-size:var(--fs-cap);font-weight:600;line-height:1.35}
-  .chips--when{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .chips--when{display:grid;grid-template-columns:1fr 1fr;gap:8px;min-inline-size:0}
   .chips--when .chip{display:flex}
   .chips--when .chip span{width:100%;padding:0 10px}
   .chips--when .chip:first-child{grid-column:1 / -1}
